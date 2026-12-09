@@ -40,6 +40,10 @@ No file contents are sent. The whole client is one file: [`coop/scripts/coop.mjs
 
 This plugin is the Claude Code side. Teammates using Claude, ChatGPT, Cursor, VS Code or Gemini CLI connect to the same project through Coop's remote MCP server: see [coopwork.ai](https://coopwork.ai).
 
+## Self-hosting
+
+Coop itself is open source (AGPL-3.0): [github.com/coopwork-ai/coop](https://github.com/coopwork-ai/coop). Run your own server with Docker, then point this plugin at it with `export COOP_SERVIDOR=<your url>` before starting `claude`.
+
 ## License
 
 MIT
