@@ -1,0 +1,8 @@
+{
+  "name": "coop",
+  "version": "0.1.0",
+  "description": "Oficina en directo de Coop para Claude Code: presencia, pizarra de sesiones, avisos de choque y canal del equipo.",
+  "author": { "name": "Coop", "url": "https://coopwork.ai" },
+  "homepage": "https://coopwork.ai/en/connect",
+  "keywords": ["equipo", "coordinación", "oficina"]
+}
