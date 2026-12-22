@@ -7,7 +7,7 @@
       "name": "coop",
       "source": "./coop",
       "description": "Conecta tus sesiones de Claude Code con la oficina de tu equipo en Coop: el equipo ve qué hace cada Claude y Coop avisa si dos personas tocan los mismos ficheros o el mismo repositorio.",
-      "version": "0.1.0"
+      "version": "0.3.0"
     }
   ]
 }
